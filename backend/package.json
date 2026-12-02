@@ -1,0 +1,14 @@
+{
+  "name": "sos-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env server.js"
+  },
+  "dependencies": {
+    "express": "^5.0.0",
+    "pg": "^8.13.0",
+    "cors": "^2.8.5"
+  }
+}
