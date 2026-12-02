@@ -1,8 +1,6 @@
 # Slaves of Stereotypes
 Online clothing store with worldwide delivery.
 
-Навчальний стартовий шаблон, не готовий магазин.
-
 ## Local setup (Windows PowerShell)
 Install Git, Node.js 22+ and PostgreSQL. Clone this repository:
 ```powershell
